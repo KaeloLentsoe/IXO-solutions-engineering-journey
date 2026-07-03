@@ -1,5 +1,15 @@
 # What is IXO?
 
+## Official Documentation
+
+Before reading this note, explore the official documentation:
+
+- https://docs.ixo.world/
+- https://docs.ixo.world/introduction
+- https://docs.ixo.world/introduction/what-is-ixo
+
+---
+
 ## Overview
 
 IXO is a Layer 1 blockchain and digital public infrastructure designed for coordinating impact.
